@@ -212,20 +212,6 @@ A plataforma permite registrar questões, acompanhar acertos e erros e visualiza
 ---
 <br><br>
 <div align="center">
-
-### `🔐 acesso para visitantes`
-<br>
-
-Criei um usuário de demonstração para que **recrutadores, avaliadores e visitantes**
-possam acessar o sistema, navegar pelas funcionalidades e conhecer o projeto na prática.
-
-<br>
-
-| 🔑 Acesso | Informação |
-|---|---|
-| 👤 Usuário | `teste@gmail.com` |
-| 🔐 Senha | `teste123` |
-
 <br>
 
 <a href="https://upquestoes.vercel.app">
